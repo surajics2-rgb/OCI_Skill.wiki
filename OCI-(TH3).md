@@ -1,4 +1,4 @@
-3# .What is region?
+# 3. What is region?
 
 ** *A region in cloud computing is a specific physical geographical area where a cloud provider houses its data centers.**
 
