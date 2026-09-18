@@ -10,3 +10,4 @@ why use Identity and Access Management (IAM) Policies Specify who (users, groups
 
 # # #** What is BURGER ?
 A burger menu is a navigation icon made of three stacked horizontal lines that opens a hidden menu when clicked or tapped.
+<img width="326" height="178" alt="image" src="https://github.com/user-attachments/assets/ec5458eb-f63e-455a-8bd2-e1b3c6ba7e7a" />
