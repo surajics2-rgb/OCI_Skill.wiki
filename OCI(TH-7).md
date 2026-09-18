@@ -7,3 +7,6 @@
 Policies keep cloud environments safe, organized, and compliant. They control who can enter, what actions they can take, and how data is stored.
 
 why use Identity and Access Management (IAM) Policies Specify who (users, groups, or apps) can access which cloud resources and what actions they can perform (like viewing, editing, or deleting.
+
+# # #** What is BURGER ?
+A burger menu is a navigation icon made of three stacked horizontal lines that opens a hidden menu when clicked or tapped.
