@@ -1,5 +1,5 @@
  **1.what is a subnet mask and why do we need it?**
-A subnet mask is a 32-bit number that splits an IP address into two parts: a network portion and a host (device) portion
+* A subnet mask is a 32-bit number that splits an IP address into two parts: a network portion and a host (device) portion
 It works like a filter to show which part of the address points to the network and which part points to your computer.
 
  * Breaking a big network into smaller pieces cuts down on unnecessary broadcast traffic and improves speed.
