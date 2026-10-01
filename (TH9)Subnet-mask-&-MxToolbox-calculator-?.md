@@ -17,6 +17,16 @@ It works like a filter to show which part of the address points to the network a
 
 <img width="838" height="398" alt="image" src="https://github.com/user-attachments/assets/c63fd2b3-264b-45ca-bda4-8f192b365e89" />
 
+# According to our requirement select all details and find it .
+
+
+<img width="1058" height="584" alt="image" src="https://github.com/user-attachments/assets/482dd3f8-6ee8-45e3-b2f5-1e93d4b07950" />
+
+
+
+
+
+
 
 
 
