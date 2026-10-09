@@ -7,7 +7,12 @@ A Boot Volume is a persistent block storage device that contains:
  ###  1.System files, 2.Boot files,3.Installed software, 4. System configurations,5.Operating System
 
 
-... Directory Name and his works,
+... Directory Name and his works.
+
+<img width="359" height="567" alt="image" src="https://github.com/user-attachments/assets/bb2ac6cb-e8cc-462d-9de4-71df14050d4f" />
+
+
+
 
 
 **. /Root Directory** :A root directory is the top-most or highest-level folder in a computer's file system hierarchy from which all other folders, subdirectories, and files branch out. 
