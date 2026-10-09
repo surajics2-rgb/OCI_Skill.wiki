@@ -55,4 +55,9 @@ These files are generally text-based and control various aspects of the operatin
 **. etc/passwd** The /etc/passwd file in Linux is a plain-text configuration file that acts as a database for all local user accounts. It is readable by all users on the system permissions so that essential utilities can map numeric User IDs to usernames, but it is writable only by the root use.
 
 
+**. /srv | Data used by services (web, ftp, etc.). Website files, FTP data, and other service-specific data are stored here.
+
+
+
+
 
