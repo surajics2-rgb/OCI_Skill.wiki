@@ -32,22 +32,22 @@ A Boot Volume is a persistent block storage device that contains:
 For example, when a removable storage device is connected, the operating system may automatically mount it under /media.When the device is removed, its mount point is normally released.
 
 
-**. /etc — System Configuration**
+**. /etc — System Configuration**The /etc directory contains important system-wide configuration files.
+These files are generally text-based and control various aspects of the operating system and installed services.
 
 
-**. /sys — System Information**
+**. /sys — System Information** These commands are divided into categories depending on whether you need details about the operating system, hardware components, or real-time resource utilization
+
+**. /lib — Library Files**  In Linux, a .lib file is not a standard native binary library extension; instead, Linux systems use .a for static libraries and .so (Shared Object) for dynamic libraries.
 
 
-**. /lib — Library Files**
+**. /tmp — Temporary Files** Temporary files are short-term digital files created by your operating system or software programs to hold data while a task is being completed.
 
 
-**. /tmp — Temporary Files**
+**. /usr — System Resources** Computer system resources in Linux are the limited hardware or software components managed by the to run processes and applications
 
 
-**. /usr — System Resources**
-
-
-**. etc/passwd**
+**. etc/passwd** The /etc/passwd file in Linux is a plain-text configuration file that acts as a database for all local user accounts. It is readable by all users on the system permissions so that essential utilities can map numeric User IDs to usernames, but it is writable only by the root use.
 
 
 
