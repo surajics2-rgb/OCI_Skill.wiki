@@ -18,11 +18,15 @@
 <img width="1340" height="647" alt="github2" src="https://github.com/user-attachments/assets/6a0a0da0-31b3-4766-a92d-b7cf7802a819" />
 
 
-step3 
-## when we created Github account 
-## login option enter email_id/user_name
-## enter password .
-## then after click sign_in button 
+**step3 **
+
+**when we created Github account **
+
+**login option enter gmail_id/user_name**
+
+**enter password .**
+
+**then after click sign_in button **
 
 <img width="1242" height="648" alt="github3" src="https://github.com/user-attachments/assets/bfa1e214-5263-4ccf-9a30-9f9aa40e2207" />
 
