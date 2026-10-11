@@ -5,3 +5,10 @@
 
 
 # 2 cloud
+
+Cloud computing means an organization uses IT resources provided by a cloud service provider, such as Oracle Cloud, instead of owning all the physical infrastructure.
+
+The cloud provider manages the underlying physical data centers and hardware, while the organization manages the cloud resources it uses.
+
+<img width="686" height="613" alt="image" src="https://github.com/user-attachments/assets/decb1670-4099-4874-8f96-9786ec943ebe" />
+
