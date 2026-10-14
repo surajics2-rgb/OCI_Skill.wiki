@@ -12,6 +12,12 @@ _click on Identity & Security then go-to compartment and click it _.
 
 <img width="1365" height="577" alt="image" src="https://github.com/user-attachments/assets/819b5ff0-59e2-4bc9-a197-a5e9953f8c1f" />
 
+# step3
+click create compartment
+
+<img width="1363" height="617" alt="image" src="https://github.com/user-attachments/assets/fb0485b1-40a4-4a68-9cb7-08f0cd3eec20" />
+
+
 
 
 
