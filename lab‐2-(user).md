@@ -12,15 +12,21 @@
 <img width="1358" height="647" alt="c1" src="https://github.com/user-attachments/assets/3d5a0f06-c639-4b96-aa86-e781848b6711" />
 
 # step 2
-<img width="944" height="558" alt="u2" src="https://github.com/user-attachments/assets/010c3465-5020-4143-a477-11479009e19c" />
+
+<img width="1346" height="568" alt="image" src="https://github.com/user-attachments/assets/aed7feec-1c50-48b3-9251-1d0459258aac" />
+
 
 # step 3
-<img width="654" height="425" alt="u3" src="https://github.com/user-attachments/assets/15ce0da0-1bb3-4dcb-b8aa-89f11c15ab7a" />
+<img width="1363" height="614" alt="image" src="https://github.com/user-attachments/assets/d94d9579-f1f8-494b-90d2-aac8dd16c335" />
+<img width="1363" height="614" alt="image" src="https://github.com/user-attachments/assets/e8da1a71-cb97-42c9-b7b2-cc04dfc6c5ba" />
+
 
 # step 4
-<img width="629" height="496" alt="u4" src="https://github.com/user-attachments/assets/13e332be-f1e8-4083-aed5-6b729a74bcd3" />
+<img width="1348" height="594" alt="image" src="https://github.com/user-attachments/assets/c3e48a55-cd12-4f96-bbd1-e73221ee1356" />
 
 # step 5
+<img width="1356" height="605" alt="image" src="https://github.com/user-attachments/assets/000ae6e5-62bd-4bfb-96e4-e963806c05de" />
+
 
 <img width="567" height="354" alt="u5" src="https://github.com/user-attachments/assets/cfa222fb-30b9-46bc-a9d4-cc40e7868db5" />
 # step 6
