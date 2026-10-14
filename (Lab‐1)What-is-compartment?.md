@@ -6,5 +6,12 @@
 
 <img width="1363" height="645" alt="image" src="https://github.com/user-attachments/assets/0d6d07a0-097b-4881-9a09-a2eb7258dfda" />
 
+# step2
+
+_click on Identity & Security then go-to compartment and click it _.
+
+<img width="1365" height="577" alt="image" src="https://github.com/user-attachments/assets/819b5ff0-59e2-4bc9-a197-a5e9953f8c1f" />
+
+
 
 
