@@ -26,6 +26,12 @@ _click on Identity & Security then go-to compartment and click it _.
 <img width="1322" height="592" alt="image" src="https://github.com/user-attachments/assets/9fdb7fcb-ce27-43b2-80bc-f6b90e4136e7" />
 
 
+**step4**
+
+<img width="1365" height="643" alt="image" src="https://github.com/user-attachments/assets/786f66b0-3d7f-4aa4-b2ff-6b144e38becd" />
+
+
+
 
 
 
