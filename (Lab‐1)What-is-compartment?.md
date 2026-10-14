@@ -1,12 +1,13 @@
 # 1. What is compartment?
 ** A compartment is a logical container used to organize, isolate, and control access to your cloud resources and **
 *compartment like a folder or a project workspace. Every cloud resource you create such as a virtual machine, database, or network—must live inside a specific compartment.*
-# step1
+
+**step1**
 **Go-to burger menu and click**
 
 <img width="1363" height="645" alt="image" src="https://github.com/user-attachments/assets/0d6d07a0-097b-4881-9a09-a2eb7258dfda" />
 
-# step2
+**step2**
 
 _click on Identity & Security then go-to compartment and click it _.
 
