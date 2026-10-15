@@ -1,5 +1,9 @@
 # user 
 
+User - A User represents an individual person who needs access to OCI. Each person should have their own user account rather than sharing an account. This helps with security and auditing because actions can be associated with the individual user.
+
+
+
 # step by step how to create
 
 
@@ -47,7 +51,9 @@ _ravi singh_
 
 ................................
 
-# # **. USER**
+# # **. USER** Group - A Group is a collection of users who need similar types of access. Instead of assigning permissions to every user individually, we can create a group and assign users to it. Then we use an IAM policy to give that group the required permissions.
+
+
 ** go to home page navigation menu**
 
 <img width="1302" height="602" alt="image" src="https://github.com/user-attachments/assets/cab20676-6091-47d9-a33f-90407251fe88" />
