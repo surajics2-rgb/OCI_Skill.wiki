@@ -28,7 +28,7 @@
 <img width="1356" height="605" alt="image" src="https://github.com/user-attachments/assets/000ae6e5-62bd-4bfb-96e4-e963806c05de" />
 
 
-<img width="567" height="354" alt="u5" src="https://github.com/user-attachments/assets/cfa222fb-30b9-46bc-a9d4-cc40e7868db5" />
+
 # step 6
 <img width="1356" height="638" alt="image" src="https://github.com/user-attachments/assets/bd9e8861-959b-4822-9585-3a61a506f80a" />
 
