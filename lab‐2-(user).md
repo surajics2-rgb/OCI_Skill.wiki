@@ -30,10 +30,16 @@
 
 <img width="567" height="354" alt="u5" src="https://github.com/user-attachments/assets/cfa222fb-30b9-46bc-a9d4-cc40e7868db5" />
 # step 6
-<img width="1341" height="530" alt="u6" src="https://github.com/user-attachments/assets/6bc85ec0-d550-4baf-8f2a-c503a1416a13" />
+<img width="1356" height="638" alt="image" src="https://github.com/user-attachments/assets/bd9e8861-959b-4822-9585-3a61a506f80a" />
+
 
 # step 7
-<img width="1353" height="575" alt="u7" src="https://github.com/user-attachments/assets/6fc7f716-16da-44a3-ba76-87bcdc8dcde4" />
+**Two user created**
+_suraj singh_
+_ravi singh_
+
+<img width="1362" height="646" alt="image" src="https://github.com/user-attachments/assets/45844926-5f3c-48bf-b47e-fef75f4ff979" />
+
 
 
 
