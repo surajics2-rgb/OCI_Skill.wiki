@@ -48,6 +48,27 @@ _ravi singh_
 ................................
 
 # # **. USER**
+** go to home page navigation menu**
+
+<img width="1302" height="602" alt="image" src="https://github.com/user-attachments/assets/cab20676-6091-47d9-a33f-90407251fe88" />
+
+<img width="1299" height="550" alt="image" src="https://github.com/user-attachments/assets/f200d850-07cf-4e89-91f5-77705f1e0fd6" />
+
+<img width="1365" height="595" alt="image" src="https://github.com/user-attachments/assets/35316963-edce-46f1-afb2-b297ac483c06" />
+
+<img width="1365" height="594" alt="image" src="https://github.com/user-attachments/assets/cbbfd8f3-8afd-4e2e-ac5c-949baa26bffa" />
+
+<img width="1359" height="606" alt="image" src="https://github.com/user-attachments/assets/428ecbc8-dd79-484d-9856-f2756cdb2478" />
+
+
+<img width="1352" height="640" alt="image" src="https://github.com/user-attachments/assets/bc6a7c25-b1ab-4078-a22f-66621c90d45a" />
+
+**Assign user to group**
+
+<img width="1365" height="608" alt="image" src="https://github.com/user-attachments/assets/e6d7ae80-3042-464c-921d-721614ecc373" />
+
+
+
 
 
 
