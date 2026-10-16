@@ -12,6 +12,9 @@
 <img width="377" height="182" alt="image" src="https://github.com/user-attachments/assets/c238be4b-26a0-469a-a0f8-b5c40c1bbd98" />
 
 
+# RFC In 1996, IETF published RFC 1918, which reserved specific IPv4 address ranges for private networks. These addresses are used inside organizations, homes, and cloud networks and cannot be directly routed on the public Internet.
+
+
 
 
 
