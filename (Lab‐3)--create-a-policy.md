@@ -11,11 +11,11 @@
 
 <img width="1363" height="651" alt="image" src="https://github.com/user-attachments/assets/ddcb8dfb-edd4-408f-82eb-b4d712a98859" />
  
-# policy had created inspect Level.
+# policy created inspect Level.
 
 <img width="1365" height="639" alt="image" src="https://github.com/user-attachments/assets/caaab134-bf7b-43ee-9f83-f11f0eb4b34b" />
 
-# policy had created read Level.
+# policy created read Level.
 
 <img width="1365" height="632" alt="image" src="https://github.com/user-attachments/assets/76ef21f8-43cd-459b-a87f-308fb7b601f9" />
 
