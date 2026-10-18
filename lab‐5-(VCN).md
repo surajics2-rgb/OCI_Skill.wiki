@@ -46,9 +46,7 @@ start with this
 <img width="1360" height="648" alt="image" src="https://github.com/user-attachments/assets/073645d4-f025-45d0-b290-2e064d9ceacc" />
 
 
-# Next and create it ok
-
-<img width="1362" height="486" alt="image" src="https://github.com/user-attachments/assets/132393b3-bcb2-4c78-98c0-93826e54dce9" />
+#  create it ok
 
 
 
