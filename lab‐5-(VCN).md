@@ -25,9 +25,14 @@ start with this
 <img width="1065" height="520" alt="vcn4" src="https://github.com/user-attachments/assets/71fcf559-155b-4320-a362-1b358aebb7fa" />
 
 # step 5
+<img width="1353" height="657" alt="image" src="https://github.com/user-attachments/assets/28b58d3b-00bb-4531-9033-ab28d4bd7113" />
+<img width="1342" height="558" alt="image" src="https://github.com/user-attachments/assets/5f1287cc-e297-4a80-b875-8ec3d83ad62c" />
 
-<img width="1308" height="517" alt="image" src="https://github.com/user-attachments/assets/380c3c28-194a-4544-9de4-7ba7fb93b7cf" />
+# step 6
+<img width="1365" height="634" alt="image" src="https://github.com/user-attachments/assets/b680331c-18f4-4ab3-b85c-86669c65f006" />
 
+# step 7
+<img width="1365" height="603" alt="image" src="https://github.com/user-attachments/assets/2ea3a986-90b1-4c95-b9b3-8b9d772cf5fd" />
 
 # Next and create it ok
 
