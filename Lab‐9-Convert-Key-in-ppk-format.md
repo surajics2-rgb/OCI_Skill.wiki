@@ -28,6 +28,7 @@ A PEM/OpenSSH private key can be converted to PPK using PuTTYgen
 
 <img width="598" height="460" alt="pg4" src="https://github.com/user-attachments/assets/f7ce7e33-8b7e-4b4d-be6f-b13247fc86aa" />
 
+<img width="1362" height="610" alt="image" src="https://github.com/user-attachments/assets/6689b48f-ffb7-425f-bfd9-81d5a1dc3fa5" />
 
 Then save .(Done)
 
