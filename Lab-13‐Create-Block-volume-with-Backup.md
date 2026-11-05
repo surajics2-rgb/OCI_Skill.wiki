@@ -7,3 +7,28 @@
 
 **choose the right compartment // then click to block volume **
 <img width="1357" height="629" alt="image" src="https://github.com/user-attachments/assets/5df12573-a0b5-4b9e-bd37-2f117aeb81c3" />
+
+**give server name **
+<img width="1344" height="587" alt="image" src="https://github.com/user-attachments/assets/a20a3518-daef-4470-ab81-e519d972d8e0" />
+<img width="1344" height="579" alt="image" src="https://github.com/user-attachments/assets/4285100c-cb43-43f9-a929-feaaa0f8c30c" />
+<img width="1337" height="579" alt="image" src="https://github.com/user-attachments/assets/8922d216-8c16-40dd-b4b5-e2fbc2e4af73" />
+<img width="1355" height="598" alt="image" src="https://github.com/user-attachments/assets/f4f61818-e6aa-47db-83cf-2041bab0015a" />
+
+**Block Volume: server1_bv**
+
+**Compartment: ComputeandStorage **
+
+**Availability Domain: AD-1**
+
+**Size: 50 GB**
+
+**Encryption: Oracle-managed key**
+
+**Cross-region replication: Off**
+
+**Performance-based auto-tune: Off**
+
+**Scheduled backups: Gold**
+
+
+
