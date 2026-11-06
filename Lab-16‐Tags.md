@@ -37,6 +37,8 @@ On the Tag Namespaces page, select the root compartment:
 <img width="1356" height="586" alt="image" src="https://github.com/user-attachments/assets/9ce80925-e36c-4205-b274-715a6a4bd116" />
 <img width="1357" height="625" alt="image" src="https://github.com/user-attachments/assets/aba5dd75-a0d3-4455-bc67-8f625d397b1e" />
 
+###  — Create the Owner Tag Key (Static Value)
+
 
 
 
