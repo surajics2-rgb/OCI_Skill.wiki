@@ -38,5 +38,10 @@ output
 <img width="721" height="422" alt="image" src="https://github.com/user-attachments/assets/835c43e7-fd42-4861-82fb-fdacd4e061ca" />
 
 
+ICMP is an essential network protocol used to check connectivity, report network errors, and troubleshoot communication problems.
+
+Through ICMP messages such as Echo Request, Echo Reply, Destination Unreachable, and Time Exceeded, administrators can understand whether network communication is functioning correctly.
+
+
 
 
