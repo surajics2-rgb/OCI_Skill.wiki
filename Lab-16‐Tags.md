@@ -63,6 +63,14 @@ On the Tag Namespaces page, select the root compartment:
 <img width="1334" height="577" alt="image" src="https://github.com/user-attachments/assets/8daa9b40-3237-4e12-995c-123b91c53cf2" />
 
 
+<img width="1334" height="515" alt="image" src="https://github.com/user-attachments/assets/34b4d2ad-5333-4ce4-bb50-4e7a07baf28d" />
+<img width="1341" height="544" alt="image" src="https://github.com/user-attachments/assets/7d1d7361-77db-4a22-97e7-c4741da342d6" />
+<img width="1354" height="585" alt="image" src="https://github.com/user-attachments/assets/740bc597-795c-4da8-92c8-61bfc5ad323d" />
+<img width="1343" height="555" alt="image" src="https://github.com/user-attachments/assets/9f3184fa-e752-468a-90a4-faaecda104ae" />
+
+
+
+
 
 
 
