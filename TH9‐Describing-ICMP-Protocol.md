@@ -17,6 +17,15 @@ Ping command
 
 Used to check whether another server or device is reachable.
 
+ping 10.0.2.10
+
+
+output
+
+64 bytes from 10.0.2.10: icmp_seq=1 ttl=64 time=0.75 ms
+64 bytes from 10.0.2.10: icmp_seq=2 ttl=64 time=0.81 ms
+64 bytes from 10.0.2.10: icmp_seq=3 ttl=64 time=0.72 ms
+
 <img width="809" height="423" alt="image" src="https://github.com/user-attachments/assets/4f618c8c-0c6a-4278-971e-871c5fcaf960" />
 
 ### ICMP Type	Description
