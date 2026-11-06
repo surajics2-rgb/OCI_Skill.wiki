@@ -14,9 +14,9 @@
 <img width="1337" height="579" alt="image" src="https://github.com/user-attachments/assets/8922d216-8c16-40dd-b4b5-e2fbc2e4af73" />
 <img width="1355" height="598" alt="image" src="https://github.com/user-attachments/assets/f4f61818-e6aa-47db-83cf-2041bab0015a" />
 
-**Block Volume: server1_bv**
+**Block Volume: server_bv**
 
-**Compartment: ComputeandStorage **
+**Compartment: comput_storage**
 
 **Availability Domain: AD-1**
 
@@ -29,6 +29,14 @@
 **Performance-based auto-tune: Off**
 
 **Scheduled backups: Gold**
+
+<img width="1355" height="657" alt="image" src="https://github.com/user-attachments/assets/76464f8a-d72b-4556-9d3c-e3ea1c384d3e" />
+
+<img width="1361" height="629" alt="image" src="https://github.com/user-attachments/assets/381e9d11-badd-40f1-8426-6fa1821f5543" />
+<img width="1361" height="629" alt="image" src="https://github.com/user-attachments/assets/630115cd-285a-4f70-b6d1-85e01117565a" />
+<img width="1365" height="614" alt="image" src="https://github.com/user-attachments/assets/217f197a-8c92-49a0-a9ab-1c60b1afb871" />
+
+
 
 
 
