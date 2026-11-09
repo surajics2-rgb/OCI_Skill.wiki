@@ -10,3 +10,9 @@
 
 <img width="772" height="354" alt="image" src="https://github.com/user-attachments/assets/aafe0d8e-bb09-4cd9-bcf3-50d2a4e14fbb" />
 
+10.0.0.20 is the destination IP address.
+22 is the TCP port number.
+Telnet attempts to establish a TCP connection with port 22 on the destination instance.
+
+### Example
+telnet 10.0.0.20 22
