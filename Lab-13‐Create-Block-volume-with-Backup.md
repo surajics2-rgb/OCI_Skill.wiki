@@ -31,6 +31,9 @@
 **Scheduled backups: Gold**
 
 <img width="1355" height="657" alt="image" src="https://github.com/user-attachments/assets/76464f8a-d72b-4556-9d3c-e3ea1c384d3e" />
+<img width="1347" height="586" alt="image" src="https://github.com/user-attachments/assets/e1b3ecfe-4082-4c55-8eb5-76d50b4a1472" />
+
+
 
 <img width="1361" height="629" alt="image" src="https://github.com/user-attachments/assets/381e9d11-badd-40f1-8426-6fa1821f5543" />
 <img width="1361" height="629" alt="image" src="https://github.com/user-attachments/assets/630115cd-285a-4f70-b6d1-85e01117565a" />
