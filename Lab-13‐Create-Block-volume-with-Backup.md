@@ -44,9 +44,28 @@
 
 <img width="1344" height="571" alt="image" src="https://github.com/user-attachments/assets/906e68e1-0541-45c4-8c3d-edaa63a58239" />
 <img width="1286" height="587" alt="image" src="https://github.com/user-attachments/assets/5b0f124f-c4f3-4cc2-bd00-3833056fc57b" />
+..............................................................
 
+
+**Step 1 — Log in to the server using PuTTY. Connect to hub_server1 over SSH with the opc account and the private key configured for the instance. Check the currently visible storage:**
 
 <img width="654" height="410" alt="image" src="https://github.com/user-attachments/assets/a1a910e8-002d-4e5c-8a86-8ee6f69eda8f" />
+
+Step 2 — Copy and execute the iSCSI Connect commands. Return to iSCSI commands & information, copy the Connect section and execute its commands in PuTTY, in the same order.
+
+<img width="1363" height="583" alt="image" src="https://github.com/user-attachments/assets/5954e676-1fcf-4860-8ba8-4ed15360cb54" />
+
+sudo iscsiadm -m node -o new -T iqn.2015-12.com.oracleiaas:959be010-f6a4-4f1a-a0d3-0195d03a353c -p 169.254.2.2:3260
+sudo iscsiadm -m node -o update -T iqn.2015-12.com.oracleiaas:959be010-f6a4-4f1a-a0d3-0195d03a353c -n node.startup -v automatic
+sudo iscsiadm -m node -T iqn.2015-12.com.oracleiaas:959be010-f6a4-4f1a-a0d3-0195d03a353c -p 169.254.2.2:3260 -l
+
+
+
+
+
+
+
+
 
 
 
