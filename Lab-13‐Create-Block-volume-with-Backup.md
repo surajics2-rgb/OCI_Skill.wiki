@@ -109,6 +109,11 @@ Step 3 — Verify the new disk. In PuTTY, run:
 <img width="664" height="454" alt="image" src="https://github.com/user-attachments/assets/4cde5d38-f92f-4139-8ee1-68c33f7ec7d9" />
 
 
+<img width="1365" height="542" alt="image" src="https://github.com/user-attachments/assets/0bd07ffb-7cd8-433a-a3f1-b11254e142cb" />
+<img width="1359" height="610" alt="image" src="https://github.com/user-attachments/assets/05482af2-92cc-45ce-a370-71064cc4a378" />
+
+
+
 
 
 
