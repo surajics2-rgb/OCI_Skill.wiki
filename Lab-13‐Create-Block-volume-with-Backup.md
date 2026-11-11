@@ -1,18 +1,30 @@
 **Create a Block Volume in the OCI Console**
 
 
-
+### step1
 <img width="1357" height="611" alt="image" src="https://github.com/user-attachments/assets/926b5ae4-4ede-44e4-ba02-87d3b46f43c9" />
+
+### step2
+
 <img width="1351" height="563" alt="image" src="https://github.com/user-attachments/assets/81c1bcbc-d00b-4c05-99b7-88fab26de11d" />
+
+### step3
 
 **choose the right compartment // then click to block volume **
 <img width="1357" height="629" alt="image" src="https://github.com/user-attachments/assets/5df12573-a0b5-4b9e-bd37-2f117aeb81c3" />
 
+### step4
+
 **give server name **
 <img width="1344" height="587" alt="image" src="https://github.com/user-attachments/assets/a20a3518-daef-4470-ab81-e519d972d8e0" />
+### step5
 <img width="1344" height="579" alt="image" src="https://github.com/user-attachments/assets/4285100c-cb43-43f9-a929-feaaa0f8c30c" />
+### step6
 <img width="1337" height="579" alt="image" src="https://github.com/user-attachments/assets/8922d216-8c16-40dd-b4b5-e2fbc2e4af73" />
+### step7
 <img width="1355" height="598" alt="image" src="https://github.com/user-attachments/assets/f4f61818-e6aa-47db-83cf-2041bab0015a" />
+
+### step8
 
 **Block Volume: server_bv**
 
@@ -30,24 +42,44 @@
 
 **Scheduled backups: Gold**
 
+### step9
+
 <img width="1355" height="657" alt="image" src="https://github.com/user-attachments/assets/76464f8a-d72b-4556-9d3c-e3ea1c384d3e" />
 
 
-
+### step10
 
 <img width="1361" height="629" alt="image" src="https://github.com/user-attachments/assets/630115cd-285a-4f70-b6d1-85e01117565a" />
+
+### step12
+
 <img width="1365" height="614" alt="image" src="https://github.com/user-attachments/assets/217f197a-8c92-49a0-a9ab-1c60b1afb871" />
+
+### step13
+
 <img width="1347" height="586" alt="image" src="https://github.com/user-attachments/assets/e1b3ecfe-4082-4c55-8eb5-76d50b4a1472" />
+
+### step14
+
 <img width="1361" height="629" alt="image" src="https://github.com/user-attachments/assets/381e9d11-badd-40f1-8426-6fa1821f5543" />
+
+### step15
 
 <img width="1361" height="557" alt="image" src="https://github.com/user-attachments/assets/91e2f625-eec7-4198-ae80-3257b4469856" />
 
+### step16
+
 <img width="1344" height="571" alt="image" src="https://github.com/user-attachments/assets/906e68e1-0541-45c4-8c3d-edaa63a58239" />
+
+### step17
+
 <img width="1286" height="587" alt="image" src="https://github.com/user-attachments/assets/5b0f124f-c4f3-4cc2-bd00-3833056fc57b" />
 ..............................................................
 
 
-**Step 1 — Log in to the server using PuTTY. Connect to hub_server1 over SSH with the opc account and the private key configured for the instance. Check the currently visible storage:**
+**Step 1 Log in to the server using PuTTY
+
+ — Log in to the server using PuTTY. Connect to hub_server1 over SSH with the opc account and the private key configured for the instance. Check the currently visible storage:**
 
 <img width="752" height="440" alt="image" src="https://github.com/user-attachments/assets/67825253-a833-4170-aa71-25619263c60e" />
 
@@ -110,7 +142,12 @@ Step 3 — Verify the new disk. In PuTTY, run:
 
 
 <img width="1365" height="542" alt="image" src="https://github.com/user-attachments/assets/0bd07ffb-7cd8-433a-a3f1-b11254e142cb" />
+
 <img width="1359" height="610" alt="image" src="https://github.com/user-attachments/assets/05482af2-92cc-45ce-a370-71064cc4a378" />
+
+### All command
+<img width="451" height="404" alt="image" src="https://github.com/user-attachments/assets/3e0b3244-6705-4420-9d58-cbd0a5328c7b" />
+
 
 
 
