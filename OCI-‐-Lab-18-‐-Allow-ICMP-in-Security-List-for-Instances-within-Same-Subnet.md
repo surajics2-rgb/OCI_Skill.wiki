@@ -50,6 +50,8 @@ Stateful and stateless rules: A stateful rule tracks permitted traffic and autom
 
 **Connect to both servers using PuTTY**
 
+Step 1. Open Compute → Instances and select the Comput_Storage compartment. Identify the public IP addresses of bastion1 and server.
+
 
 
 
