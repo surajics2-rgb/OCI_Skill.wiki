@@ -11,11 +11,11 @@ Private key in PPK format
 Username of the instance
 For this lab, the username used is
 
-Step 1: Open PuTTY
+**Open PuTTY**
 
 <img width="544" height="442" alt="image" src="https://github.com/user-attachments/assets/5aa3b301-34ac-4c0f-b0e6-d2516e39b108" />
 
-**Step 2: Get the Public IP from OCI**
+** Get the Public IP from OCI**
 Go to Instances page in the OCI Console.
 Select the correct compartment and identify the required server.
 
@@ -23,7 +23,7 @@ Select the correct compartment and identify the required server.
 Download PuTTYGen for window--------- then extract files from zip.
 then open PuTTY Gen 
 
-**Step 3: Enter the Public IP in PuTTY**
+** Enter the Public IP in PuTTY**
 <img width="828" height="555" alt="image" src="https://github.com/user-attachments/assets/0dca5d81-d4e6-4dfa-89af-93bd46ee16be" />
 
 
