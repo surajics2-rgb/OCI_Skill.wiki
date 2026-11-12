@@ -54,6 +54,57 @@ Step 1. Open Compute → Instances and select the Comput_Storage compartment. Id
 
 
 
+**number 3**
+<img width="1317" height="280" alt="image" src="https://github.com/user-attachments/assets/d32c653c-b4d4-4cf8-b0d5-ea0badfad294" />
+
+step 4
+<img width="558" height="78" alt="image" src="https://github.com/user-attachments/assets/30a9f4b7-aed4-4efa-a2d6-6e4f290b449f" />
+
+5
+
+<img width="651" height="177" alt="image" src="https://github.com/user-attachments/assets/fc09ad28-fdb8-4251-ae0c-6b1227a896fd" />
+
+6
+<img width="676" height="450" alt="image" src="https://github.com/user-attachments/assets/8ad475b3-442a-4477-8628-01814f78b713" />
+7
+<img width="791" height="225" alt="image" src="https://github.com/user-attachments/assets/4ec1cd03-dc3f-4805-aa96-4ce123f6c357" />
+8
+<img width="647" height="81" alt="image" src="https://github.com/user-attachments/assets/766b1dc8-eba9-40ca-9908-c949c2f4a6c3" />
+9
+<img width="722" height="437" alt="image" src="https://github.com/user-attachments/assets/b81c238e-354d-4c87-a96d-3497794238b0" />
+
+10
+<img width="657" height="409" alt="image" src="https://github.com/user-attachments/assets/66526324-1d12-4d32-af60-ec4bc3d1798e" />
+11
+<img width="617" height="395" alt="image" src="https://github.com/user-attachments/assets/5c7ea25b-7c53-4d25-9f66-1860870ba535" />
+12
+<img width="655" height="306" alt="image" src="https://github.com/user-attachments/assets/01e0b0b2-931f-418f-8fba-75b42648aaaf" />
+
+13
+<img width="660" height="408" alt="image" src="https://github.com/user-attachments/assets/d155ae38-141b-4bfe-a0c6-db6b088e1425" />
+14
+<img width="660" height="453" alt="image" src="https://github.com/user-attachments/assets/aee547fd-f910-42b4-a186-3b967f687dbc" />
+15
+<img width="642" height="92" alt="image" src="https://github.com/user-attachments/assets/47731c67-b01f-4052-9248-dba42193a75a" />
+16
+<img width="659" height="267" alt="image" src="https://github.com/user-attachments/assets/5d0df3a0-54c2-4f8d-b6b4-9d36885fba37" />
+17
+<img width="640" height="313" alt="image" src="https://github.com/user-attachments/assets/cd34eee0-42c2-47ee-ad92-a09f9fdc0c54" />
+18
+<img width="661" height="126" alt="image" src="https://github.com/user-attachments/assets/964a2a22-21e2-4eb6-b37d-275f36368850" />
+19
+<img width="669" height="228" alt="image" src="https://github.com/user-attachments/assets/79023fb3-0246-4d56-b315-abda4b669af7" />
+20
+
+
+
+
+
+
+
+
+
+
 
 
 
