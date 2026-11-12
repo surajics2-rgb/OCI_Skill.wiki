@@ -27,6 +27,40 @@ then open PuTTY Gen
 <img width="828" height="555" alt="image" src="https://github.com/user-attachments/assets/0dca5d81-d4e6-4dfa-89af-93bd46ee16be" />
 
 
+**After successful key authentication, the command prompt is displayed.**
+<img width="716" height="482" alt="image" src="https://github.com/user-attachments/assets/971c3967-69a2-4ea1-9768-54daf26999cd" />
+
+
+
+### step by step
+
+**OCI Instance**
+     **↓**
+
+**Get Public IP**
+     **↓**
+
+**Open PuTTY**
+     **↓**
+
+**Enter Public IP**
+     **↓**
+
+**SSH → Auth → Credentials**
+     **↓**
+
+**Select PPK Private Key**
+     **↓**
+
+**Open Session**
+     **↓**
+
+**Login as opc**
+     **↓**
+
+**Remote Access to Instance**
+
+
 
 
 
