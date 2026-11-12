@@ -58,6 +58,16 @@ Once selected, the key path appears in the Private key file for authentication f
 
 <img width="449" height="438" alt="image" src="https://github.com/user-attachments/assets/6cb3e5e1-d323-47a7-8509-b81b3c6cc2fc" />
 
+After the Public IP and private key are configured, click Open.
+
+
+opc
+After successful key authentication, the command prompt is displayed.
+
+
+<img width="706" height="477" alt="image" src="https://github.com/user-attachments/assets/a05914b7-d924-4129-adeb-41cc553dadf3" />
+
+
 **OCI Instance**
      **↓**
 
