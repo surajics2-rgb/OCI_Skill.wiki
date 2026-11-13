@@ -30,8 +30,10 @@ The command displays the total space used by the files and directories inside /u
 ** Check the Block Volume Before Unmounting.**
 * lsblk
 * df -h
-lsblk --- displays the available block devices, partitions, logical volumes, and their mount points.
-df -h ----- displays the filesystem size, used space, available space, and mount location in a human-readable format.
+
+**lsblk --- displays the available block devices, partitions, logical volumes, and their mount points.**
+
+**df -h ----- displays the filesystem size, used space, available space, and mount location in a human-readable format.**
 
 
 
