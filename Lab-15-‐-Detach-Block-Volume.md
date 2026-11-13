@@ -13,3 +13,17 @@ To detach a block volume is the process of safely disconnecting a persistent blo
 **• Unmount the Drive: Before detaching, you must unmount the file system from the guest operating system (OS) and remove any active application dependencies.**
 
 **• Disconnect iSCSI/Network Paths: If the volume is connected via protocols like iSCSI, you should disconnect the session at the OS level prior to triggering the detachment in the cloud console, CLI, or API to prevent OS errors or data corruption**
+
+Step ****: Verify the Data in the Mounted Block Volume
+
+Before detaching the Block Volume, verify the existing data in the mounted directory.
+
+1. Connect to the Compute Instance using PuTTY.
+2. Open the mounted directory /u01 and create a test file, if required.
+3. Verify that the test file has been created.
+4. Execute the following command to display the total disk space occupied by the directory in a human-readable format:
+
+
+
+
+
