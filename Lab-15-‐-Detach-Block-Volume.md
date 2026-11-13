@@ -5,6 +5,7 @@ To detach a block volume is the process of safely disconnecting a persistent blo
 ### Key Aspects of Detaching a Block Volume
 
 ### Data Persistence:
+
 ** The data on the volume remains intact and preserved after detachment, allowing you to reattach the same volume to another instance or keep it for backup purposes.**
 
 ### Safe Best Practices:
