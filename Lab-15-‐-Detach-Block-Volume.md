@@ -37,7 +37,54 @@ The command displays the total space used by the files and directories inside /u
 
 **df -h ----- displays the filesystem size, used space, available space, and mount location in a human-readable format.**
 
-<img width="798" height="571" alt="image" src="https://github.com/user-attachments/assets/a245f319-f033-42a6-ab37-c7d4647a2a90" />
+<img width="740" height="555" alt="image" src="https://github.com/user-attachments/assets/03fca59e-84d1-4528-a550-5d6e283077dc" />
+
+<img width="660" height="414" alt="image" src="https://github.com/user-attachments/assets/b1e99e9a-3c02-4c37-8242-4d296e7f1e72" />
+
+<img width="1048" height="718" alt="image" src="https://github.com/user-attachments/assets/78b8fb2a-606e-4c2c-b3aa-3f51a95fda91" />
+
+
+**Open the fstab file using the vi editor.**
+**vi fstab**
+
+**Remove the Block Volume entry.**
+
+Navigate to the last line containing the /u01 mount configuration and delete that line.
+
+Make sure to remove only the entry associated with the detached Block Volume. Do not modify entries belonging to the boot volume or other filesystems.
+
+**Save and exit the file.**
+
+Press Esc, type:
+
+:wq
+
+**Verify the updated file.**
+
+cat fstab
+
+Confirm that the /u01 mount entry has been removed.
+
+The Linux-side detachment procedure is now complete.
+
+**Detach the Block Volume from the OCI Console**
+
+Return to the OCI Console and open the Attached block volumes section of the Compute Instance.
+
+* Locate the Block Volume server1_bv.
+
+* Click the three-dot menu (⋯) beside the volume.
+
+* Select Detach.
+
+### Navigation Menu → Compute → Instances → Select your instance → Storage
+
+**For example, select hub-server1 if that is the instance you are using.**
+
+<img width="1337" height="641" alt="image" src="https://github.com/user-attachments/assets/856af84e-a991-4241-b876-6c7db448ef4f" />
+
+
+
 
 
 
