@@ -48,8 +48,85 @@ Ingress rules control traffic arriving at a server or instance. The default list
 
 Stateful and stateless rules: A stateful rule tracks permitted traffic and automatically allows its responses. A stateless rule does not automatically permit response traffic; a matching rule is needed in the opposite direction.
 
+
+**both servers public IP need to open in PuTTY.**
+
+<img width="1334" height="605" alt="image" src="https://github.com/user-attachments/assets/3518a425-86ae-42d8-8ac9-b53ac8245ce0" />
+
+
 **Connect to both servers using PuTTY**
 
-Step 1. Open Compute → Instances and select the Comput_Storage compartment. Identify the public IP addresses of bastion1 and server.
+ Open Compute → Instances and select the Comput_Storage compartment. Identify the public IP addresses of bastion1 and server.
+
+** Open two PuTTY sessions. Enter 129.153.5.64 for bastion1 and 129.80.213.66 for amazonserver, using SSH port 22 and the respective configured private keys.**
+
+**Sign in as opc to both servers. Keep the two terminal sessions open for the four connectivity tests.**
+<img width="1312" height="421" alt="image" src="https://github.com/user-attachments/assets/c766f100-60d2-48a5-826e-ea5c47c666a9" />
+
+****sudo su - root****
+**After logging in, switch to the root account on each server:**
+
+<img width="1326" height="420" alt="image" src="https://github.com/user-attachments/assets/84579c8d-eab5-4ff1-9b66-2abb4069c780" />
+
+**hostname -i**
+**The lab displays 10.0.0.94 for bastion1 and 10.0.0.143 for appserver. The command contains a space between hostname and -i.**
+<img width="1324" height="426" alt="image" src="https://github.com/user-attachments/assets/480c6082-1087-4bd8-a6a2-07b1fb684a44" />
+
+<img width="1346" height="402" alt="image" src="https://github.com/user-attachments/assets/ae7d409f-1707-4cd1-85b1-b07704985362" />
+
+**Enable Stateless, leave the destination CIDR 0.0.0.0/0 and IP protocol All Protocols unchanged, then select Save changes.**
+<img width="1339" height="608" alt="image" src="https://github.com/user-attachments/assets/1aa2620e-a39a-48e3-bc00-56c778db6f46" />
+
+** Test connectivity from each server to the other server's private IP address:**
+now  10.0.0.94 for bastion1 and 10.0.0.143 for appserver.
+
+But Here : 
+bastion1  ( ping 10.0.0.143 )
+appserver (ping 10.0.0.94 )
+
+<img width="1327" height="417" alt="image" src="https://github.com/user-attachments/assets/18d909c2-faa4-447a-834b-7e2530c18d07" />
+
+
+..............................................................................................................
+
+Allow ICMP ingress with the existing egress rule
+
+ In Ingress Rules, remove the two existing ICMP Type 3 rules for this controlled lab test, leaving the SSH rule in place.
+
+<img width="1365" height="630" alt="image" src="https://github.com/user-attachments/assets/e3211cad-e660-4b08-91fa-19c06ae71404" />
+
+
+Configure the new rule as follows:
+
+<img width="1017" height="283" alt="image" src="https://github.com/user-attachments/assets/bdb98e62-ce2d-4c50-8e5a-6b0ffe5341d2" />
+
+
+<img width="1364" height="604" alt="image" src="https://github.com/user-attachments/assets/703233b2-7047-4e06-ba4b-e638dc38f523" />
+
+Run the same ping commands in both PuTTY sessions:
+
+
+bastion1 on ( ping 10.0.0.143 )
+appserver on (ping 10.0.0.94 )
+
+<img width="1324" height="433" alt="image" src="https://github.com/user-attachments/assets/f22ab089-f20b-4f26-9f40-ed3315108c57" />
+
+
+
+
+
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
 
 
