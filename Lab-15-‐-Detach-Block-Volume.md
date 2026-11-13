@@ -84,7 +84,35 @@ Return to the OCI Console and open the Attached block volumes section of the Com
 <img width="1337" height="641" alt="image" src="https://github.com/user-attachments/assets/856af84e-a991-4241-b876-6c7db448ef4f" />
 
 
-<img width="1355" height="626" alt="image" src="https://github.com/user-attachments/assets/82251b1f-86d9-40f7-8286-a5af8779af16" />
+<img width="1345" height="623" alt="image" src="https://github.com/user-attachments/assets/5361f937-ab8d-4501-a9fc-d28b5e6811fd" />
+
+<img width="1350" height="606" alt="image" src="https://github.com/user-attachments/assets/7a036c90-ea84-412c-91cd-cf0874d489c2" />
+
+
+
+
+### Confirm the Block Volume Detachment
+
+**After selecting Detach, a confirmation window titled Detach block volume appears.**
+
+<img width="611" height="351" alt="image" src="https://github.com/user-attachments/assets/fa1b9dc9-9cc6-4c1b-8edf-dcc026c6e193" />
+
+<img width="1340" height="596" alt="image" src="https://github.com/user-attachments/assets/0afccd32-1de0-43ca-90e9-bea1b04f0e75" />
+
+
+**Once the operation completes successfully, the Block Volume attachment is removed from the instance's attached volumes list.**
+
+**The Block Volume itself remains available under Storage → Block Volumes, where it can be attached to another compatible Compute Instance when required.**
+
+* Verified the existing data in the mounted directory.
+* Checked the Block Volume and filesystem information using lsblk and df -h.
+* Unmounted the logical volume from /u01.
+* Retrieved the iSCSI disconnect commands from the OCI Console.
+* Executed the iSCSI disconnect commands and verified removal of the device.
+* Removed the Block Volume mount entry from /etc/fstab.
+* Initiated and confirmed the Block Volume detachment in OCI.
+* Verified the Detaching status in the OCI Console.
+
 
 
 
