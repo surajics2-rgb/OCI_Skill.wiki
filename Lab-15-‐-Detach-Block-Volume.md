@@ -84,6 +84,10 @@ Return to the OCI Console and open the Attached block volumes section of the Com
 <img width="1337" height="641" alt="image" src="https://github.com/user-attachments/assets/856af84e-a991-4241-b876-6c7db448ef4f" />
 
 
+<img width="1355" height="626" alt="image" src="https://github.com/user-attachments/assets/82251b1f-86d9-40f7-8286-a5af8779af16" />
+
+
+
 
 
 
