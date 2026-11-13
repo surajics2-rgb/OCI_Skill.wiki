@@ -1,0 +1,14 @@
+###  Detach Block Volume.
+
+To detach a block volume is the process of safely disconnecting a persistent block storage volume from a virtual machine, cloud instance, or host system without losing the data stored on it.
+
+### Key Aspects of Detaching a Block Volume
+
+### Data Persistence:
+** The data on the volume remains intact and preserved after detachment, allowing you to reattach the same volume to another instance or keep it for backup purposes.**
+
+### Safe Best Practices:
+
+**• Unmount the Drive: Before detaching, you must unmount the file system from the guest operating system (OS) and remove any active application dependencies.**
+
+**• Disconnect iSCSI/Network Paths: If the volume is connected via protocols like iSCSI, you should disconnect the session at the OS level prior to triggering the detachment in the cloud console, CLI, or API to prevent OS errors or data corruption**
