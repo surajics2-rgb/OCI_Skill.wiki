@@ -26,6 +26,8 @@ Before detaching the Block Volume, verify the existing data in the mounted direc
 
 * du -sh /u01
 The command displays the total space used by the files and directories inside /u01.
+<img width="655" height="65" alt="image" src="https://github.com/user-attachments/assets/faf23cc7-1456-4439-8f90-9990f8c38d2c" />
+
 
 ** Check the Block Volume Before Unmounting.**
 * lsblk
@@ -35,6 +37,7 @@ The command displays the total space used by the files and directories inside /u
 
 **df -h ----- displays the filesystem size, used space, available space, and mount location in a human-readable format.**
 
+<img width="798" height="571" alt="image" src="https://github.com/user-attachments/assets/a245f319-f033-42a6-ab37-c7d4647a2a90" />
 
 
 
