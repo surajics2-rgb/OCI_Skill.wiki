@@ -42,6 +42,9 @@ go to vcn server then subnet.
 
 **Step 7**  Open PuTTY and try to connect to the bastion server in the public subnet using its public IP address.
 
+<img width="1362" height="586" alt="image" src="https://github.com/user-attachments/assets/6bf6fea2-64ef-47cc-a8fa-7a2db965e0e5" />
+
+
 
 
 
