@@ -1,0 +1,57 @@
+<img width="600" height="600" alt="WhatsApp Image 2026-11-17 at 8 56 13 PM" src="https://github.com/user-attachments/assets/41ee9750-9a30-44f5-b736-4675222e9381" />
+
+
+**To allow TCP traffic in a cloud security list (such as in Oracle Cloud Infrastructure or similar virtual firewalls), you configure an ingress (inbound) or egress (outbound) rule specifying TCP as the protocol and defining the target port range and source/destination IP blocks.**
+
+**An organization is using Oracle Cloud Infrastructure (OCI) for its cloud services. The network administrator has been asked to ensure that all instances within a specific subnet can only communicate with each other on port 22 (SSH) and should not accept any other inbound traffic from outside the subnet. The administrator decides to use OCI's networking features to accomplish this task. Which of the following should the administrator configure to meet the requirement.**
+
+**Create a security list for the subnet that allows inbound traffic on port 22 from the subnet's CIDR range and denies all other inbound traffic.**
+
+**Assign a security group to each instance within the subnet, with a rule that allows inbound traffic on port 22 from the subnet's CIDR range.**
+
+**Configure a stateful security group that drops all network traffic except for SSH traffic on port 22 for the entire subnet.**
+
+
+**Lab environment: VCN hub_vcn; public subnet public subnet-hub_vcn (10.0.0.0/24); private subnet private subnet-hub_vcn (10.0.1.0/24); instances bastion1 (PuTTY hostname bastion-1).**
+
+### (Step 1)Remove the SSH login rule and test connectivity.
+
+go to vcn server then subnet.
+
+<img width="1365" height="603" alt="image" src="https://github.com/user-attachments/assets/d03c7435-410f-4fb0-9d3c-bcfb57e08639" />
+
+**Step 2. In the Subnets tab, select the appropriate network compartment.**
+
+<img width="1365" height="617" alt="image" src="https://github.com/user-attachments/assets/ddba4adf-5cf0-4d7b-92a5-85ec77e4c4f6" />
+
+**Step 3**
+
+<img width="1365" height="607" alt="image" src="https://github.com/user-attachments/assets/07862eb2-73d1-45ce-87ed-33028f18de90" />
+
+**Step 4.** In the public subnet, select the Security tab.
+
+<img width="1365" height="639" alt="image" src="https://github.com/user-attachments/assets/676ac71b-5d28-4c8f-9f5f-dc4710de9533" />
+
+**Step 5**
+
+<img width="1361" height="630" alt="image" src="https://github.com/user-attachments/assets/3cc1fb6a-fc78-421d-b923-900ec2191026" />
+
+**Step 6**
+
+<img width="1365" height="656" alt="image" src="https://github.com/user-attachments/assets/d3c65f8a-15f4-469f-9b10-9788e39be46d" />
+
+**Step 7**  Open PuTTY and try to connect to the bastion server in the public subnet using its public IP address.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
