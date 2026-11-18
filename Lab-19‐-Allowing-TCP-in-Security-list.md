@@ -44,6 +44,34 @@ go to vcn server then subnet.
 
 <img width="1362" height="586" alt="image" src="https://github.com/user-attachments/assets/6bf6fea2-64ef-47cc-a8fa-7a2db965e0e5" />
 
+**Step 8: Observe the result. The new PuTTY connection cannot be established after the SSH ingress rule is removed.**
+
+<img width="1360" height="626" alt="image" src="https://github.com/user-attachments/assets/f18878bc-738f-45c2-acdf-fb8abc072dab" />
+
+**Step 9. Add the SSH ingress rule again, selecting TCP and destination port 22. Use the appropriate source CIDR for the authorized client.**
+
+<img width="1341" height="623" alt="image" src="https://github.com/user-attachments/assets/9507af4c-a55c-499d-92aa-6736d5433b3a" />
+
+
+<img width="1348" height="600" alt="image" src="https://github.com/user-attachments/assets/678c838b-1d28-4e6c-a472-96866ac60d22" />
+
+<img width="1365" height="598" alt="image" src="https://github.com/user-attachments/assets/651274e8-2d06-418b-9d3f-9f5ea2cc3043" />
+
+**Add the SSH ingress rule again, selecting TCP and destination port 22. Use the appropriate source CIDR for the authorized client.**
+
+<img width="1343" height="613" alt="image" src="https://github.com/user-attachments/assets/e91bc4c3-9092-4240-be52-20c19d8d335e" />
+
+<img width="1328" height="620" alt="image" src="https://github.com/user-attachments/assets/dfe69f7e-a270-48f5-822a-207d3f287419" />
+
+**. Attempt the PuTTY login again. The SSH connection to the bastion server succeeds after the permitted rule is restored.**
+
+<img width="1365" height="636" alt="image" src="https://github.com/user-attachments/assets/c52512b7-8129-41ee-9419-86719af6ee03" />
+
+
+
+
+
+
 
 
 
