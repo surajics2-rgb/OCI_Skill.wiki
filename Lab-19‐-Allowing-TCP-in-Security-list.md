@@ -70,6 +70,33 @@ go to vcn server then subnet.
 
 
 
+**Observation: Removing the matching ingress rule blocks a new SSH login in this lab. Restoring the TCP/22 ingress rule permits the login again.**
+###  Allow SSH only from a specific public IP address.
+### step---- 1
+
+<img width="1335" height="635" alt="image" src="https://github.com/user-attachments/assets/7faab902-a9a1-4af4-a665-fb9c204feee6" />
+
+
+<img width="1365" height="605" alt="image" src="https://github.com/user-attachments/assets/1003cbce-491a-46db-9b6a-24e6d62a0467" />
+
+### step ----2
+
+<img width="1365" height="721" alt="image" src="https://github.com/user-attachments/assets/4c204f12-c9c7-49b6-9afc-21659c6458d4" />
+
+
+Step 3. Replace the source CIDR with the client public IP and append /32. In the recorded example, enter 223.191.70.43/32, select TCP, keep destination port 22, and save changes.
+
+<img width="1362" height="616" alt="image" src="https://github.com/user-attachments/assets/04c24db0-00a7-496d-b9c2-9b537b9eda00" />
+
+change IP.
+
+<img width="1094" height="574" alt="image" src="https://github.com/user-attachments/assets/790a8e1a-8538-437c-8305-d447c3a5bdf0" />
+
+
+
+
+
+
 
 
 
