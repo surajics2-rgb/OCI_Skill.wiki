@@ -32,8 +32,6 @@ created.(customer_c1)
 
 public subnet's details page, select Security 
 
-<img width="1307" height="591" alt="image" src="https://github.com/user-attachments/assets/c2cf1f43-682d-405f-a3fe-e1a57b874e91" />
-
 <img width="1353" height="618" alt="image" src="https://github.com/user-attachments/assets/fefc811e-83d4-4e76-945f-52ac31f9d050" />
 
 <img width="1360" height="599" alt="image" src="https://github.com/user-attachments/assets/17bcb515-cacb-4f37-b0e0-c1932fa213a4" />
