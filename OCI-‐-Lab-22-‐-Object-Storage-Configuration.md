@@ -14,5 +14,5 @@ Structured data is information arranged in a predefined format, where each field
 * Other file formats
 Unstructured data does not follow a fixed format or predefined structure. It can include different types of files.
 
-<img width="700" height="1024" alt="WhatsApp Image 2026-11-20 at 11 10 59 PM" src="https://github.com/user-attachments/assets/53df1b27-182b-4992-b55e-f8f79ead2954" />
+<img width="900" height="604" alt="WhatsApp Image 2026-11-20 at 11 10 59 PM" src="https://github.com/user-attachments/assets/53df1b27-182b-4992-b55e-f8f79ead2954" />
 
