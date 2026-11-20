@@ -49,6 +49,63 @@ Block Volume cost estimate: 200 GB,
 
 
 
+### Creating a bucket in OCI.
+
+<img width="1351" height="568" alt="image" src="https://github.com/user-attachments/assets/54745699-99a1-4307-957a-49afcb54cffc" />
+
+<img width="1362" height="602" alt="image" src="https://github.com/user-attachments/assets/169a8d8d-f601-41f3-9891-5b6653caac16" />
+
+### Enter the Bucket Name
+### On the Create Bucket page, provide the following bucket name:
+
+<img width="1359" height="617" alt="image" src="https://github.com/user-attachments/assets/37cd761d-b982-4921-9297-9002c7a2c565" />
+
+
+<img width="1362" height="615" alt="image" src="https://github.com/user-attachments/assets/871bb091-bf63-47b3-a28a-bbc8a37cc9c3" />
+
+<img width="1374" height="605" alt="image" src="https://github.com/user-attachments/assets/3c39a1fb-4523-4582-b293-e644c4fe4648" />
+
+<img width="1353" height="633" alt="image" src="https://github.com/user-attachments/assets/fa7e1c35-5cf3-4934-9ea8-24d786dfcb6d" />
+
+**created sample-bucket**
+
+<img width="1365" height="596" alt="image" src="https://github.com/user-attachments/assets/0367f7e1-3651-40a0-81eb-f66cf6c337e9" />
+
+
+<img width="1365" height="620" alt="image" src="https://github.com/user-attachments/assets/c782b0db-7866-47cd-bea0-5d859b50f58c" />
+
+
+**Step 1 — Open the Objects tab**
+
+Inside sample-bucket1, click Objects.
+
+** 2.Select Upload objects**
+
+<img width="1363" height="630" alt="image" src="https://github.com/user-attachments/assets/d8ecddad-9db7-456a-a35f-884ffdaa3f53" />
+
+
+
+Step 3 — Select a file and the storage tier
+
+<img width="1349" height="601" alt="image" src="https://github.com/user-attachments/assets/dcdd5900-b938-4816-8cac-c5832bcf6a24" />
+
+
+
+Step 4 — Click Next
+
+After the selected file appears in the upload list, click Next.
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
