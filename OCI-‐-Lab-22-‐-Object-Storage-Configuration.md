@@ -35,6 +35,19 @@ Unstructured data does not follow a fixed format or predefined structure. It can
 **The supplied screenshots compare 200 GB of storage using the estimator settings illustrated below. The estimates are examples in Indian rupees (INR), not fixed rates for every account or region.**
 
 
+* Block Volume — Balanced, 10 VPU/GB | 200 GB | ₹812.13
+* Object Storage — Standard | 200 GB | ₹462.92
+* Object Storage — Infrequent Access | 200 GB | ₹181.54
+* Object Storage — Archive | 200 GB | ₹47.20
+
+**The Block Volume example uses the Balanced performance level. The Object Storage examples show progressively lower storage estimates for Standard, Infrequent Access, and Archive. Lower monthly storage cost does not automatically mean lower total cost: infrequent retrieval, minimum retention, requests, and other billing conditions can matter. The estimator is used for planning, while actual charges depend on usage and the current Oracle rate card. A Block Volume should not be replaced with Object Storage solely because the displayed storage price is lower.**
+
+Block Volume cost estimate: 200 GB, 
+
+<img width="1344" height="594" alt="image" src="https://github.com/user-attachments/assets/7104c14b-b3e9-43d7-8913-c5994af10c18" />
+
+
+
 
 
 
