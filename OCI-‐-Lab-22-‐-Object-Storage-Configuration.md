@@ -14,7 +14,7 @@ Structured data is information arranged in a predefined format, where each field
 * Other file formats
 Unstructured data does not follow a fixed format or predefined structure. It can include different types of files.
 
-<img width="400" height="404" alt="WhatsApp Image 2026-11-20 at 11 10 59 PM" src="https://github.com/user-attachments/assets/53df1b27-182b-4992-b55e-f8f79ead2954" />
+<img width="700" height="404" alt="WhatsApp Image 2026-11-20 at 11 10 59 PM" src="https://github.com/user-attachments/assets/53df1b27-182b-4992-b55e-f8f79ead2954" />
 
 
 ### The main difference between Block Storage and Object Storage is how the data is maintained:
@@ -26,7 +26,7 @@ Unstructured data does not follow a fixed format or predefined structure. It can
  
 ### how it store
 
-<img width="536" height="464" alt="WhatsApp Image 2026-11-20 at 11 24 02 PM" src="https://github.com/user-attachments/assets/fbdc9f76-1174-4517-8794-aea1b6f31d79" />
+<img width="736" height="464" alt="WhatsApp Image 2026-11-20 at 11 24 02 PM" src="https://github.com/user-attachments/assets/fbdc9f76-1174-4517-8794-aea1b6f31d79" />
 
 
 
