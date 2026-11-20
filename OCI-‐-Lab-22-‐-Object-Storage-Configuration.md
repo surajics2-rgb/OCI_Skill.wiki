@@ -75,25 +75,20 @@ Block Volume cost estimate: 200 GB,
 <img width="1365" height="620" alt="image" src="https://github.com/user-attachments/assets/c782b0db-7866-47cd-bea0-5d859b50f58c" />
 
 
-**Step 1 — Open the Objects tab**
+Step 1 — Open the Objects tab
 
 Inside sample-bucket1, click Objects.
 
-** 2.Select Upload objects**
-
 <img width="1363" height="630" alt="image" src="https://github.com/user-attachments/assets/d8ecddad-9db7-456a-a35f-884ffdaa3f53" />
 
-
-
-Step 3 — Select a file and the storage tier
+** 2.Select Upload objects**
 
 <img width="1349" height="601" alt="image" src="https://github.com/user-attachments/assets/dcdd5900-b938-4816-8cac-c5832bcf6a24" />
 
-
-
-Step 4 — Click Next
+Step 3 — Select a file and the storage tier
 
 After the selected file appears in the upload list, click Next.
+
 
 
 
