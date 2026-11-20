@@ -26,7 +26,7 @@ Unstructured data does not follow a fixed format or predefined structure. It can
  
 ### how it store
 
-<img width="736" height="464" alt="WhatsApp Image 2026-11-20 at 11 24 02 PM" src="https://github.com/user-attachments/assets/fbdc9f76-1174-4517-8794-aea1b6f31d79" />
+<img width="436" height="364" alt="WhatsApp Image 2026-11-20 at 11 24 02 PM" src="https://github.com/user-attachments/assets/fbdc9f76-1174-4517-8794-aea1b6f31d79" />
 
 
 
