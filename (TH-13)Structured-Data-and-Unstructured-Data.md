@@ -4,7 +4,7 @@
 
 **Structured data is data that uses a predefined and expected format. This can come from many different sources, but the common factor is that the fields are fixed, as is the way that it is stored (hence , structured). This predetermined data model enables easy entry, querying, and analysis**.
 
-<img width="1036" height="304" alt="WhatsApp Image 2026-11-23 at 7 35 01 PM" src="https://github.com/user-attachments/assets/799dfdab-f715-4ece-af92-9f035bd6de04" />
+<img width="1036" height="404" alt="WhatsApp Image 2026-11-23 at 7 35 01 PM" src="https://github.com/user-attachments/assets/799dfdab-f715-4ece-af92-9f035bd6de04" />
 
 
 
