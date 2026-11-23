@@ -8,11 +8,12 @@
 
 
 
-
-
 * ### unstructured data lacks a predefined model and exists in raw formats like text, images, audio, and video.
 
-**Just as structured data comes with definition, unstructured data lacks definition. Rather than predefined fields in a purposeful format, unstructured data can come in all shapes and sizes. Though typically text (like an open text field in a form), unstructured data can come in many forms to be stored as objects: images, audio, video, document files, and other file formats. The common thread with all unstructured data is a lack of definition.**
+<img width="1006" height="624" alt="WhatsApp Image 2026-11-23 at 7 43 25 PM" src="https://github.com/user-attachments/assets/1b2b9ee5-32f8-474a-ba4c-d38fb57e02d3" />
+
+
+** structured data comes with definition, unstructured data lacks definition. Rather than predefined fields in a purposeful format, unstructured data can come in all shapes and sizes. Though typically text (like an open text field in a form), unstructured data can come in many forms to be stored as objects: images, audio, video, document files, and other file formats. The common thread with all unstructured data is a lack of definition.**
 
 Structured” and “unstructured” are terms used to classify data based on its format  rules.
 
