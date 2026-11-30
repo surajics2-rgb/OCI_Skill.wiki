@@ -108,6 +108,76 @@ Step 4 — Select Upload objects
 
 <img width="1357" height="605" alt="image" src="https://github.com/user-attachments/assets/b60a7271-836e-4e0d-af54-b90813ff267e" />
 
+### What is PAR(Pre-Authorization Request)?
+A Pre-Authorization Request is a request sent to an insurance company to get approval for a medical treatment or hospital admission before the treatment is performed.
+
+### **How does pre-authorization work?**
+
+* ### Bucket Owner: 
+**You create a private bucket and upload a file.**
+
+* ### Create PAR:
+** You generate a link with specific permissions.**
+
+* ### Control Sharing:
+
+** Set read/write access and expiration time.**
+
+* ### Share Link:
+** Send the URL to the recipient through email or WhatsApp.**
+
+* ### Recipient:
+
+** Opens the link and accesses the permitted object**
+
+<img width="736" height="424" alt="WhatsApp Image 2026-11-30 at 12 25 41 PM" src="https://github.com/user-attachments/assets/0a1854c5-70c1-45e6-aeee-cd48ef107e63" />
+
+
+### Example
+
+**1. Patient visits the hospital**
+   
+   **The patient provides their health insurance card, policy details and ID proof.**
+
+**2. Hospital sends a pre-authorization request**
+   
+   **The hospital's insurance/TPA desk submits a request to the insurance company with:**
+  *  **- Patient details**
+*    **- Diagnosis**
+*    **- Proposed treatment**
+*    **- Estimated treatment cost**
+*    **- Doctor's recommendation**
+
+**3. Insurance company reviews the request**
+   
+ * **  **The insurer checks:****
+*    ****- Whether the policy is active****
+*    ****- Whether the treatment is covered****
+*    ****- Waiting periods and exclusions****
+*    ****- Sum insured available****
+*    ****- Medical necessity****
+
+**4. Insurance company gives a decision**
+   
+ *   **Approved**
+    **Cashless treatment is authorized up to the approved amount.**
+*    **Rejected**
+    **The request is denied with a reason.**
+   
+*    **Query / Pending**
+    **Additional documents or clarification are required.**
+**5. Final bill submission**
+   
+   **After treatment, the hospital submits the final bill and discharge summary. The insurer reviews the final claim and settles the eligible amount directly with the hospital.**
+****Example****
+* **Suppose:**
+* **- Estimated hospital bill: ₹2,00,000**
+* **- Pre-authorization approved: ₹1,50,000**
+* **- Final bill: ₹1,80,000**
+
+
+
+
   
 
 
