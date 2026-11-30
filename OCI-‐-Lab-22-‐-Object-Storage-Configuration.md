@@ -88,8 +88,31 @@ Step 3 — Select a file and the storage tier
 <img width="1349" height="601" alt="image" src="https://github.com/user-attachments/assets/dcdd5900-b938-4816-8cac-c5832bcf6a24" />
 
 
+Step 4 — Select Upload objects
 
-After the selected file appears in the upload list, click Next.
+**The Objects page initially shows No items to display because the bucket is empty. Click Upload objects.**
+
+**5 After the selected file appears in the upload list, click Next.**
+
+<img width="1330" height="681" alt="image" src="https://github.com/user-attachments/assets/83305063-b54a-479d-801c-d744c9c00777" />
+
+** 6 after any file selection go to next button.**
+
+<img width="1347" height="612" alt="image" src="https://github.com/user-attachments/assets/51832dba-813f-4a8c-a7b5-1ad085b1719d" />
+
+** 7 Verify the file name and size in Review and upload files, then click Upload objects.**
+
+<img width="1326" height="579" alt="image" src="https://github.com/user-attachments/assets/10ba0ccd-9bfe-48e9-beba-8ba19275c692" />
+
+<img width="1328" height="595" alt="image" src="https://github.com/user-attachments/assets/d19abdbf-d3ed-4bb9-8cd4-0566b8b217c4" />
+
+<img width="1357" height="605" alt="image" src="https://github.com/user-attachments/assets/b60a7271-836e-4e0d-af54-b90813ff267e" />
+
+  
+
+
+
+
 
 
 
