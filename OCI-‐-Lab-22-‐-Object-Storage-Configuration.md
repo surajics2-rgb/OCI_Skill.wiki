@@ -176,6 +176,28 @@ A Pre-Authorization Request is a request sent to an insurance company to get app
 * **- Final bill: ₹1,80,000**
 
 
+Step 1 — Navigate to Management
+
+Inside sample-bucket, select the Management tab.
+
+<img width="1361" height="629" alt="image" src="https://github.com/user-attachments/assets/6dec0f62-413c-4f3f-8577-970cef3f9f34" />
+
+
+<img width="1347" height="600" alt="image" src="https://github.com/user-attachments/assets/72286249-7b84-45c9-b080-ee06fce5cb46" />
+
+<img width="1370" height="612" alt="image" src="https://github.com/user-attachments/assets/15dadb79-1cae-4b1d-baba-f91a18dbaf20" />
+
+**Complete object name including the extension.**
+
+**Copy the newly generated URL**
+
+<img width="1364" height="614" alt="image" src="https://github.com/user-attachments/assets/f6456cb9-c202-44fd-8efe-197bb3703b33" />
+
+Test the link in a browser
+
+
+
+
 
 
   
