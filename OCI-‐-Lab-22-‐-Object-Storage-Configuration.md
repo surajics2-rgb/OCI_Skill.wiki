@@ -195,6 +195,86 @@ Inside sample-bucket, select the Management tab.
 
 Test the link in a browser
 
+<img width="1357" height="644" alt="image" src="https://github.com/user-attachments/assets/8cc8e2a6-766d-440f-993c-348ea3172ef8" />
+
+
+<img width="1365" height="685" alt="image" src="https://github.com/user-attachments/assets/7534efa6-9d4c-4f2e-b5fc-e13a3f86abca" />
+
+### Bucket policies
+
+Three relevant bucket-management features are Lifecycle policies, Retention rules, and Replication policies. They have different purposes:
+
+**Open Policies. In sample-bucket, click the Policies tab.**
+
+<img width="1363" height="634" alt="image" src="https://github.com/user-attachments/assets/4dbc1f55-62bd-4340-94bb-7dedb340ec3e" />
+
+
+<img width="1352" height="652" alt="image" src="https://github.com/user-attachments/assets/a3949cf9-db7a-4324-8b84-4815d3a83ee6" />
+
+**Choose Create rule. In Lifecycle policy rules, click Create rule.**
+
+The configured Number of days is the trigger interval for the chosen rule, based on the relevant object/version timestamps. Selecting Latest Versions is not the same as disabling versioning. The period should follow the organization's or client's storage policy.
+
+
+<img width="1349" height="550" alt="image" src="https://github.com/user-attachments/assets/ba33f154-9586-408a-b674-3e8e3b1a60f5" />
+
+<img width="1365" height="636" alt="image" src="https://github.com/user-attachments/assets/d8cf3edf-a426-4b7e-a3d5-3d09066d128f" />
+
+
+<img width="1348" height="622" alt="image" src="https://github.com/user-attachments/assets/a6253599-831a-43bd-91ae-d51ebe0c0afe" />
+
+
+### Retention rules
+
+<img width="1363" height="624" alt="image" src="https://github.com/user-attachments/assets/669acb09-4316-4bb9-9cd6-adf530289e70" />
+
+
+<img width="1366" height="633" alt="image" src="https://github.com/user-attachments/assets/16ed9945-6c93-4265-893c-e959837bddfe" />
+
+**if you get error when you create then **
+
+<img width="1348" height="572" alt="image" src="https://github.com/user-attachments/assets/7838e3d5-9aa3-4add-9cb3-d8c1a717598d" />
+
+
+**then go to **
+
+<img width="1365" height="596" alt="image" src="https://github.com/user-attachments/assets/b99aec34-8d72-4135-bbbc-67386f8c9305" />
+
+
+
+<img width="1362" height="613" alt="image" src="https://github.com/user-attachments/assets/23b22c1b-0740-4e5a-a059-f0b414b460ca" />
+
+
+
+
+### Replication policy
+
+<img width="1355" height="699" alt="image" src="https://github.com/user-attachments/assets/c31abb26-307e-4b23-8ae5-17de8a800e94" />
+
+
+<img width="1362" height="619" alt="image" src="https://github.com/user-attachments/assets/ba90769e-14f2-4811-9504-49f4e4514e1e" />
+
+
+
+
+
+
+
+
+<img width="1354" height="626" alt="image" src="https://github.com/user-attachments/assets/01b46d0a-01a7-4c22-a74a-8cec733fa420" />
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
